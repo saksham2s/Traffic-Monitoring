@@ -1,0 +1,13 @@
+# --- Kafka producer (main.py) dependencies ---
+confluent-kafka==2.3.0
+simplejson==3.19.2
+
+# --- Spark consumer (spark-city.py) dependencies ---
+pyspark==3.5.1
+python-dotenv==1.0.1
+
+# NOTE: pyspark is only needed if you ever run spark-city.py directly with
+# `python jobs/spark-city.py` from your host machine. When running it
+# INSIDE the spark-master/spark-worker Docker containers via spark-submit,
+# PySpark is already provided by the apache/spark Docker image — you don't
+# need to pip install it there.
